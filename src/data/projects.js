@@ -2,33 +2,39 @@
 // `github` is the repo shown in the header of that project's page.
 export const projects = [
   {
-    path: '/board-game',
-    title: 'Board Game Bot',
-    pageTitle: 'Using Neural Nets and MCST to play board games',
-    github: 'https://github.com/wpitt3/connect4',
-    summary:
-      'I used Python Golang and TensorFlow to train bots to play board games, such as connect 4 and Azul, with reinforcement learning based around Neural Networks and a Monte Carlo Search Tree',
+    path: '/thesis',
+    title: 'MSc Thesis',
+    pageTitle: 'MSc Thesis',
+    subtitle: 'Using Self-Supervised learning to improve robustness of Keypoint based Sign Language Recognition',
+    github: 'https://github.com/wpitt3/SLT_xe25973',
+    summary: 'Redesigned a skeleton-based attention model for a sign language to text based translation, to improve robustness to video based artifacts present in data. Used linear probe on intermediate layers as a low-cost method to measure model encoder performance.',
   },
   {
     path: '/ner',
-    title: 'Proper Name/Noun extraction',
-    pageTitle: 'Named Entity Recognition',
+    title: 'Theme Detection and Coreference Resolution',
     github: 'https://github.com/wpitt3/nlp',
     summary:
-      'I used spaCy and knowledge bases to analyse books to find characters and places. I then used the context of the labeled data to find and label further examples within the text.',
-  },
-  {
-    path: '/hangman',
-    title: 'Impossible Hangman',
-    pageTitle: 'Impossible Hangman',
-    github: 'https://github.com/wpitt3/hangman',
-    summary:
-      'I used minimax tree search to make a hangman game which altered the word the player was guessing ensuring that they took as many guesses as possible',
+        'Used pretrained transformers to tag and embed sentences from novels. Used masking, dimension reduction, and clustering to identify themes within the text. Used NER and Coreference Resolution to identify, deduplicate and attribute events to entities within the text and validated these against online knowledge bases.',
   },
   {
     href: 'https://github.com/wpitt3/football-league-positions',
     title: 'Football League Position Analysis',
     summary:
-      'I developed software which analysed data on current table state and upcoming football fixtures to calculate and visualise the furthest a team could move within X weeks',
+        'Developed a statistical engine using expected goals over multiple seasons to predict upcoming results with strong accuracy. Calculated and visualised possible team position based on upcoming fixtures over N weeks.',
   },
+  {
+    path: '/board-game',
+    title: 'Board Game Bot',
+    subtitle: 'Using Neural Nets and MCST to play board games',
+    github: 'https://github.com/wpitt3/connect4',
+    summary:
+      'Golang/Pytorch project to train bots to play board games, using policy and search Neural Networks to guide a Monte Carlo Search Tree',
+  },
+  {
+    path: '/hangman',
+    title: 'Impossible Hangman',
+    github: 'https://github.com/wpitt3/hangman',
+    summary:
+      'Used tree search with lookahead to maximise remaining available words, based on player move, to ensure player will always lose at hangman game.',
+  }
 ]

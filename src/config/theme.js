@@ -19,7 +19,7 @@ const theme = {
     header: 'Raleway, "Helvetica Neue", Helvetica, Arial, sans-serif',
   },
   layout: {
-    maxWidth: '768px',
+    maxWidth: '1070px',
     smallImageWidth: '350px',
     wideImageWidth: '1200px',
   },

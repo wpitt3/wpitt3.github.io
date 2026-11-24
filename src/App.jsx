@@ -4,11 +4,13 @@ import BoardGame from './pages/BoardGame.jsx'
 import Ner from './pages/Ner.jsx'
 import Hangman from './pages/Hangman.jsx'
 import NotFound from './pages/NotFound.jsx'
+import Thesis from "./pages/Thesis";
 
 export default function App() {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
+      <Route path="/thesis" element={<Thesis />} />
       <Route path="/board-game" element={<BoardGame />} />
       <Route path="/ner" element={<Ner />} />
       <Route path="/hangman" element={<Hangman />} />

@@ -7,7 +7,7 @@ export default function ProjectsSection() {
     <Section title="Projects" id="projects">
       {projects.map((p) => (
         <p key={p.title}>
-          <b>{p.path ? <Link to={p.path}>{p.title}</Link> : <a href={p.href}>{p.title}</a>}</b>{' '}
+          <b>{p.path ? <Link to={p.path}>{p.title}</Link> : <a href={p.href}>{p.title}</a>}</b>{' : '}
           {p.summary}
         </p>
       ))}

@@ -6,7 +6,7 @@ import site from '../config/site.js'
 
 export default function Home() {
   return (
-    <Page home title={site.name} subtitle="Machine Learning / NLP Engineer, Software Developer">
+    <Page home title={site.name} subtitle="Data Scientist | Software Developer">
       <AboutSection />
       <ProjectsSection />
       <SkillsSection />

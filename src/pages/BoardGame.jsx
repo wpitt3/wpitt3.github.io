@@ -6,7 +6,7 @@ const project = projects.find((p) => p.path === '/board-game')
 
 export default function BoardGame() {
   return (
-    <Page title={project.pageTitle} github={project.github}>
+    <Page title={project.title} subtitle={project.subtitle} github={project.github}>
       <Section title="Azul">
         <p>Azul is a game consisting of several rounds where each player will select tiles from a stochastically generated shared pool. Each player has perfect knowledge of the state of the game during the round, but has imperfect knowledge of the tiles that will be available during subsequent rounds. The game is scored based upon arrangements of tiles on the players board and highest scoring arrangements take multiple rounds to complete. Each player is trying to maximise their score in each round, as well as maximising their potential for a high score in later rounds.</p>
       </Section>

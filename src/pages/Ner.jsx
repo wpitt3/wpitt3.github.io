@@ -6,7 +6,7 @@ const project = projects.find((p) => p.path === '/ner')
 
 export default function Ner() {
   return (
-    <Page title={project.pageTitle} github={project.github}>
+    <Page title={project.title} subtitle={project.subtitle} github={project.github}>
       <Section title="Named Entity Recognition">
         <p>I grabbed some copyright free books that I had read and some children’s books so that I understood some of the story and also wasn’t going to spoil the plot for myself. I labeled the data by finding all of the characters in the book and storing their first names, surname and relations to other characters. The issue with these books is that copyright free books are usually quite old and so they use some different language to modern books. The modern copyright free books are often very simple and written for children, or amateur books which have spelling mistakes and misuse of language.</p>
         <p>I used nltk to tokenize the stories into sentences. I decided against removing stop words and stemming the words as I was planning on using a lemmatizer. I used spaCy to lemmatize the sentences; this also provided me with the syntactic dependency (dep) and the part of speech (pos) of every word. The lemma is the underlying meaning of each word. Syntactic dependency is the relationship with other words in the sentences, such as whether a word is the subject or object of the sentence. Examples of parts of speech are nouns, verbs and adjectives.</p>

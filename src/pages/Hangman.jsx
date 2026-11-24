@@ -8,7 +8,7 @@ const project = projects.find((p) => p.path === '/hangman')
 
 export default function Hangman() {
   return (
-    <Page title={project.pageTitle} github={project.github}>
+      <Page title={project.title} subtitle={project.subtitle} github={project.github}>
       <Section title="What is Hangman?">
         <p>Hangman is a game where one player chooses a word of a set length and the other player must guess letters to try to work out what the word is.</p>
         <p>In my version of hangman the application chooses the word and the player guesses letters to find that word. However the application cheats and changes the word to maximise the number of guesses that the player has to make.</p>
