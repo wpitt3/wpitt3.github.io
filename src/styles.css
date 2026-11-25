@@ -71,19 +71,34 @@ a:visited { color: var(--colors-linkVisited); }
   padding: 20px;
 }
 
-.image {
-  margin: 20px auto;
-  box-shadow: 0 0 10px 3px var(--colors-imageShadow);
-}
-.small-image {
+figure { margin: 0; }
+.figure-item { margin: 20px auto; }
+.image { box-shadow: 0 0 10px 3px var(--colors-imageShadow); }
+.small-figure {
   max-width: var(--layout-smallImageWidth);
   max-height: 768px;
 }
-.big-image {
+.wide-figure {
   width: min(var(--layout-wideImageWidth), calc(100vw - 2em));
   position: relative;
   left: 50%;
   transform: translateX(-50%);
+}
+.figure-subtitle {
+  margin-top: 8px;
+  text-align: center;
+  font-size: .9em;
+  color: var(--colors-caption);
+}
+.figure-group { margin: 20px auto; }
+.figure-pair {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.figure-pair .figure-item {
+  flex: 1 1 250px;
+  margin: 0;
 }
 img { max-width: 100%; max-height: 100%; }
 

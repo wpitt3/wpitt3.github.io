@@ -7,6 +7,7 @@ const theme = {
     text: '#777777',
     heading: '#4b4b4b',
     subhead: '#888888',
+    caption: '#888888',
     headerSubtitle: '#666666',
     link: '#0000ee',
     linkVisited: '#265778',
