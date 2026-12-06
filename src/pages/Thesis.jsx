@@ -104,7 +104,7 @@ export default function Thesis() {
                   <br/>
                   The pre-training can not be shown to improve the performance of the model across unseen corruptions.
                   <br/>
-                  Generative based pre-training may limit the models ability to learn textual knowledge. This training may only allow models to learn surface level visual features and this may hinders downstream tasks such as SLR. Future work should 
+                  Generative based pre-training may limit the models ability to learn textual knowledge. This training may only allow models to learn surface level visual features and this may hinders downstream tasks such as SLR. Future work should ensure pre-training aligns more closely with downstream tasks of SLR as apposed to learning surface level visual features.
               </p>
           </Section>
     </Page>
