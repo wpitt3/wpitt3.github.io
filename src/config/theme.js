@@ -14,6 +14,12 @@ const theme = {
     border: '#eeeeee',
     codeBackground: '#f0f0ff',
     imageShadow: '#eeeeee',
+    forecastHeat: '#265778',
+    forecastText: '#ffffff',
+    zoneTop: '#e3f1e3',
+    zoneTopAccent: '#3c8d3c',
+    zoneBottom: '#f8e1e1',
+    zoneBottomAccent: '#b84040',
   },
   fonts: {
     body: 'Helvetica, Arial, sans-serif',
@@ -23,6 +29,7 @@ const theme = {
     maxWidth: '1070px',
     smallImageWidth: '350px',
     wideImageWidth: '1200px',
+    forecastWidth: '1150px',
   },
   text: {
     bodyWeight: '350',

@@ -17,10 +17,11 @@ export const projects = [
         'Used pretrained transformers to tag and embed sentences from novels. Used masking, dimension reduction, and clustering to identify themes within the text. Used NER and Coreference Resolution to identify, deduplicate and attribute events to entities within the text and validated these against online knowledge bases.',
   },
   {
+    path: '/football',
     href: 'https://github.com/wpitt3/football-league-positions',
-    title: 'Football League Position Analysis',
+    title: 'Football Team Strength Analysis',
     summary:
-        'Developed a statistical engine using expected goals over multiple seasons to predict upcoming results with strong accuracy. Calculated and visualised possible team position based on upcoming fixtures over N weeks.',
+        'Developed a statistical engine using expected goals over multiple seasons to predict upcoming results with strong accuracy. Calculated and visualised possible team position based on upcoming fixtures.',
   },
   {
     path: '/board-game',
