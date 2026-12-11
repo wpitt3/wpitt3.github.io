@@ -27,7 +27,7 @@ export default function Football() {
             <br/>
             <b>Draw Boost:</b> shows the improvement made when the likelihood of a draw is increased in games due to teams settling and playing for a draw
             <br/>
-            <b>Goals Only:</b> shows the performance when goals which are scored when the losing team is down to 10 men or late in the game when a team is winning are discounted.
+            <b>Adjusted Goals:</b> shows the performance when goals are discounted when scored when the losing team is down to 10 men or late in the game when a team is winning.
 
             <Figure size="large" src="/resources/models_comparison.png" alt="Model Comparison" />
         </Section>
